@@ -1,6 +1,6 @@
 layout: page
 title: "SPRINT BMD"
-permalink: https://nikezeusbmd.github.io/BMD/SPRINT
+permalink: https://nikezeusbmd.github.io/SPRINT
 
 wow! content! awesome!
 
