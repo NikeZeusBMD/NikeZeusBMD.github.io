@@ -1,4 +1,6 @@
 # NikeZeusBMD.github.io
 brilliant pebbles
 
-most unserious site ever o7
+Demonstration website yayyayayayyayayayyaya
+
+Something something ill put stuff on here laterrr
